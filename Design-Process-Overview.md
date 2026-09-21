@@ -1,12 +1,5 @@
 # Research Findings
 
-- [Interviews](#interviews)
-- [Secondary Research](#secondary-research)
-- [Idea Validation](#idea-validation)
-- [User Testing](#user-testing)
-
----
-
 ## Interviews
 
 ### 1. Photographers love candid photos
