@@ -109,24 +109,31 @@ Across three pairs, the **_photography is mentioned only once_**, by P3–4, fla
 
 > _P5–6:_ "The gun is too lo-fi," and "It depends on how easy it is to use the gun we design; is it easy to use, easy to aim."
 
-## Process
 
-### Electronics
+# Process
 
-Electronically, the major components to design can be catergorised into 3 systems:
+## Electronics
 
-1. The transmitter and emmiter system
-2. The haptic feedback system, and
+Electronically, the major components to design can be categorised into 3 systems:
+
+1. The transmitter and emitter system
+2. The haptic feedback system
 3. The photographing system
 
-#### 1. Transmitter and Emmiter System
+#### 1. Transmitter and Emitter System
 
-- Initial approach: LDR-based light detection — a light dependent resistor, when flashed by a light, will increase resistance which reduces current passing.
-- Limitations discovered:
+- **Initial approach:** LDR-based light detection - a light-dependent resistor, when flashed by a light, will increase resistance, which reduces the current passing.
+<img width="300" alt="ldr_setup" src="https://github.com/user-attachments/assets/4d0a351e-8563-4a91-b627-5d36e950979a" />
+
+- **Limitations discovered:**
     - minimal analog signal difference (~100 units) between background and laser hit: low sensitivity
-    - requires per-environment calibration which can constrain the environment greatly as this project has an undecided/variable deployment environment.
-- Pivot & research: identified that consumer IR remote-control tech (TSOP demodulators) solves exactly this problem — frequency-modulated signal detection ignores ambient light entirely, removing the calibration dependency.
-- Current Implementation: IR LED transmitter (38kHz carrier) + TSOP-style receiver(ZD1952) - these components were used because of availability; a stronger transmitter and receiver will be required for better range and sensitivity.
+    - requires per-environment calibration, which can constrain the environment greatly, as this project has an undecided/variable deployment environment.
+
+- **Pivot & research:** identified that consumer IR remote-control tech (TSOP demodulators) solves exactly this problem — frequency-modulated signal detection ignores ambient light entirely, removing the calibration dependency.
+
+- **Current Implementation:** IR LED transmitter (38kHz carrier) + TSOP-style receiver(ZD1952) - these components were used because of availability; a stronger transmitter and receiver will be required for better range and sensitivity.
+
+
 
 #### 2. The Haptic Feedback System
 
@@ -134,10 +141,19 @@ Still in development and will be part of the next phase of development - but wil
 
 #### 3. The photographing system
 
-- Initial approach: AI-Thinker ESP32-CAM + RHYX M21-45 Camera Module + board -
-- Limitations discovered:
+- **Initial approach:** AI-Thinker ESP32-CAM + RHYX M21-45 Camera Module + board - an affordable, accessible, programmable camera module that serves the photography purpose well.
+
+<img width="300" alt="ir_cam_setup" src="https://github.com/user-attachments/assets/859af423-1ddf-4022-86d0-3ed2fb8c66c2" />
+
+- **Limitations discovered:**
     - No JPEG hardware encoder: images cannot be compressed on the chip itself
     - PIXFORMT_JPEG fails or cause bootloops (experienced, first hand; multiple flashes and repeated flashes)
     - images are low-res and may be blurry as movement is crucial
-- Pivot & research: identified alternative camera modules such as the OV260 which is a similar size to the RHYX but can compress to JPEG and take higher res images, and is used for facial recognition; potentially offloading the processing to a computer? or using a more advanced camera like the Raspberry Pi camera module
-- Current Implementation: Playing around with the AI-Thinker module and board paired with the Transmitter and Emmiter system. This eventually gives bootloops and fails.
+
+- **Pivot & research:** identified alternative camera modules such as the OV260 which is a similar size to the RHYX but can compress to JPEG and take higher res images, and is used for facial recognition; potentially offloading the processing to a computer? or using a more advanced camera like the Raspberry Pi camera module.
+
+- **Current Implementation:** Playing around with the AI-Thinker module and board paired with the Transmitter and Emmiter system. This eventually gives bootloops and fails.
+
+E.g. photo
+<img width="300" alt="eg_img" src="https://github.com/user-attachments/assets/05968370-d141-4d0a-8696-e75340273a87" />
+
