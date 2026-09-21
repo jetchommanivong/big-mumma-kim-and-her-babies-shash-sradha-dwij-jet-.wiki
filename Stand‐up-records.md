@@ -1,0 +1,1 @@
+don't know why they want a separate page just for stand-up records either couldn't we just have this in the github folder :/
