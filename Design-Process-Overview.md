@@ -120,8 +120,7 @@ Electronically, the major components to design can be categorised into 3 systems
 2. The haptic feedback system
 3. The photographing system
 
-#### 1. Transmitter and Emitter System
-
+### 1. Transmitter and Emitter System
 - **Initial approach:** LDR-based light detection - a light-dependent resistor, when flashed by a light, will increase resistance, which reduces the current passing.
 <img width="300" alt="ldr_setup" src="https://github.com/user-attachments/assets/4d0a351e-8563-4a91-b627-5d36e950979a" />
 
@@ -133,14 +132,14 @@ Electronically, the major components to design can be categorised into 3 systems
 
 - **Current Implementation:** IR LED transmitter (38kHz carrier) + TSOP-style receiver(ZD1952) - these components were used because of availability; a stronger transmitter and receiver will be required for better range and sensitivity.
 
+<img width="300" alt="ir_result" src="https://github.com/user-attachments/assets/8df5745e-14fd-4d84-b2f6-abc6ad532073" />
 
 
-#### 2. The Haptic Feedback System
-
+### 2. The Haptic Feedback System
 Still in development and will be part of the next phase of development - but will be deployed such that the player being hit will feel a slight shock.
 
-#### 3. The photographing system
 
+### 3. The photographing system
 - **Initial approach:** AI-Thinker ESP32-CAM + RHYX M21-45 Camera Module + board - an affordable, accessible, programmable camera module that serves the photography purpose well.
 
 <img width="300" alt="ir_cam_setup" src="https://github.com/user-attachments/assets/859af423-1ddf-4022-86d0-3ed2fb8c66c2" />
@@ -154,6 +153,7 @@ Still in development and will be part of the next phase of development - but wil
 
 - **Current Implementation:** Playing around with the AI-Thinker module and board paired with the Transmitter and Emmiter system. This eventually gives bootloops and fails.
 
-E.g. photo
+E.g. photo:
+
 <img width="300" alt="eg_img" src="https://github.com/user-attachments/assets/05968370-d141-4d0a-8696-e75340273a87" />
 
