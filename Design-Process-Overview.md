@@ -153,7 +153,7 @@ Still in development and will be part of the next phase of development - but wil
 
 - **Current Implementation:** Playing around with the AI-Thinker module and board paired with the Transmitter and Emmiter system. This eventually gives bootloops and fails.
 
-E.g. photo:
+E.g. (genuinely candid) photo:
 
 <img width="300" alt="eg_img" src="https://github.com/user-attachments/assets/05968370-d141-4d0a-8696-e75340273a87" />
 
