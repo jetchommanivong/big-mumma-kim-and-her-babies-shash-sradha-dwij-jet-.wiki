@@ -66,6 +66,11 @@ Eating/chewing, mid-word, and "confused/disgusted" candid expressions came up re
 ---
 
 ## User Testing
+<img width="439" height="564" alt="Screenshot 2026-09-22 at 11 40 01 am" src="https://github.com/user-attachments/assets/64eb45d4-cb71-4dc6-97f8-a83ab7e2d156" />
+<img width="392" height="358" alt="Screenshot 2026-09-22 at 11 40 15 am" src="https://github.com/user-attachments/assets/1e8a7a59-bd4e-40fe-9be6-93eb27aa6541" />
+<img width="293" height="366" alt="Screenshot 2026-09-22 at 11 40 23 am" src="https://github.com/user-attachments/assets/0d802f2a-3cd1-4859-844a-e0d33c444a28" />
+<img width="326" height="607" alt="Screenshot 2026-09-22 at 11 40 30 am" src="https://github.com/user-attachments/assets/3e5cb9b9-e421-461f-a923-7ae1c6d14475" />
+<img width="343" height="256" alt="Screenshot 2026-09-22 at 11 40 40 am" src="https://github.com/user-attachments/assets/229668d5-2bd8-4782-bd04-9bd1904cc1af" />
 
 ### 1. The activity is engaging enough to distract from the photography, making the images truly candid
 
