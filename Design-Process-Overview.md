@@ -25,8 +25,7 @@
 
 > _P5_, on a friend practising **flash portraits** at dinner: "You see some weird photos, also some pretty photos… it was quite fun."
 
-Thematic Analysis:
-01-research/synthesis/thematic-analysis/thematic-analysis-board.pdf
+[View Thematic Analysis Here](https://github.com/jetchommanivong/big-mumma-kim-and-her-babies-shash-sradha-dwij-jet-/blob/main/01-research/synthesis/thematic-analysis/thematic-analysis-board.pdf)
 
 ---
 
