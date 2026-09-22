@@ -1,5 +1,5 @@
 # Ethical Disclaimer
-<img width="9933" height="7016" alt="2_Ethical_Disclaimer" src="https://github.com/user-attachments/assets/097ca51a-49d2-4451-b41e-fdf179a67e2f" />
+<img width="892" height="630" alt="Screenshot 2026-09-22 at 10 44 30 am" src="https://github.com/user-attachments/assets/52bbd37f-aa7f-49fa-a8e9-adac0f39ca35" />
 
 ## The Current Situation is...
 Photography in social contexts tends to fall into two categories: meticulously staged, posed photos or an unwanted ambush (users being caught off guard). 
