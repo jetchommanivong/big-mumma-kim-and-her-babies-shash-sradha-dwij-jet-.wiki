@@ -24,10 +24,10 @@ Two players shoot at each other like laser tag, each with a gun and a vest. Ever
 |---|---|---|---|
 | 1 | Pitch | Team pitches the concept to the visitors | Pitcher |
 | 2 | Consent | Both players read and sign the consent form | Game master |
-| 3 | Instructions | Game master reads the script below | Game master (Kim) |
-| 4 | Suit up | Each player gets a gun and vest. The collar goes on Player A's upper arm, the pouch is zipped shut, and Player A gets one test pulse. | Tech |
+| 3 | Instructions | Game master reads the script below | Game master |
+| 4 | Suit up | Each player gets a gun and vest. Put the collar on Player A's upper arm, zip the pouch shut, and give Player A one test pulse. | Tech |
 | 5 | **Round 1 (1 minute)** | Free play around the obstacles. Player A wears the collar. | Game master |
-| 6 | Swap | Players swap gun-and-vest sets. The collar contacts are cleaned, the collar goes on Player B, the pouch is zipped, and Player B gets one test pulse. | Tech |
+| 6 | Swap | Players swap gun-and-vest sets. Clean the collar contacts, put the collar on Player B, zip the pouch, and give Player B one test pulse. | Tech |
 | 7 | **Round 2 (1 minute)** | Free play again. Player B wears the collar. | Game master |
 | 8 | Photo review | Each player sees only their own photos from the round they were shocked in, and keeps or deletes them. Kept photos are AirDropped from the team phone. | Photo host |
 
@@ -37,10 +37,10 @@ Two players shoot at each other like laser tag, each with a gun and a vest. Ever
 >
 > One vest has a shock collar. When you're hit while wearing it, you get a small shock on your arm. You'll feel a test one first so you know what it's like.
 >
-> Stay inside the tape. Use the boxes to hide behind, but don't touch or move them, and don't touch each other. After a hit, the gun needs a second to reload, so there's no point spamming it.
+> Stay inside the tape. Use the obstacles for cover, but don't move them, and don't touch each other. After a hit, the gun needs a second to reload, so there's no point spamming it.
 >
 > Each round is one minute. Then you swap vests, so you both get a turn with the collar. We clean the collar between rounds.
 >
-> At the end you'll see the photos from your shock round and keep the ones you like. We'll AirDrop them to you.
+> At the end, you'll see the photos from your shock round and keep the ones you like. 
 >
 > If anything feels wrong, say *stop* and we pause straight away. Who wants the collar first?"
