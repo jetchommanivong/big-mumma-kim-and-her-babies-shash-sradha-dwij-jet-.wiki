@@ -1,24 +1,46 @@
-Both players have a gun and a vest and shoot at each other, like laser tag. Every hit is a candid photo, and the photos are the payoff.
+# Gameplay, Rules and Order of Events
 
-**Arena:** a 3 m × 3 m square marked with tape, with one obstacle in the centre to dodge.
+## The game
 
-### Rules for the players
+Two players shoot at each other like laser tag, each with a gun and a vest. Every hit takes a candid photo. The photos are the payoff: there are no points and no winner.
+
+**Gear:** two gun-and-vest sets and one shock collar. The collar is attached to one vest, so at half-time the players swap sets and the other player wears the collar.
+
+**Arena:** a 3 m × 3 m square marked with tape, with 2–3 obstacles placed unevenly to hide behind and dodge around.
+
+**Shock:** level 13 on the upper arm, with a servo cooldown so hits close together don't turn into repeated shocks. The collar is cleaned between players.
+
+## Rules
 
 1. Both players stay inside the tape.
-2. Nobody touches or moves the obstacle; you can only go around it.
-3. After a hit, the gun reloads for a second before the next one counts, so don't spam the gun.
-4. Anyone says **"stop"** and the game pauses immediately.
-5. You are not allowed to touch the other player.
+2. Don't touch or move the obstacles. Go around them.
+3. Don't touch the other player.
+4. After a hit, the gun reloads for a moment before the next hit counts, so don't spam the trigger.
+5. Anyone says **"stop"** and the game pauses immediately.
 
-### Timeline (15 min)
+## Order of events
 
-| Time | Stage | Duration | What happens |
+| # | Stage | What happens | Who |
 |---|---|---|---|
-| 00:00 | Pitch | 3:00 | Team pitches the concept to the visitors |
-| 03:00 | Instructions | 1:30 | Kim reads the intro and instructions |
-| 04:30 | Suit up | 2:00 | Each player gets a gun and vest; collar goes on Player A; consent check |
-| 06:30 | **Half 1** | 2:00 | Free-for-all laser tag around the obstacle |
-| 08:30 | Swap | 1:30 | Players swap gun-and-vest sets; collar moves to Player B; test pulse |
-| 10:00 | **Half 2** | 2:00 | Free-for-all again |
-| 12:00 | Photo review | 2:00 | Both players go through the photos on the app, keep or delete |
-| 14:00 | Wrap-up | 1:00 | Thank them, reset gear, and clear photos |
+| 1 | Pitch | Team pitches the concept to the visitors | Pitcher |
+| 2 | Consent | Both players read and sign the consent form | Game master |
+| 3 | Instructions | Game master reads the script below | Game master (Kim) |
+| 4 | Suit up | Each player gets a gun and vest. The collar goes on Player A's upper arm, the pouch is zipped shut, and Player A gets one test pulse. | Tech |
+| 5 | **Round 1 (1 minute)** | Free play around the obstacles. Player A wears the collar. | Game master |
+| 6 | Swap | Players swap gun-and-vest sets. The collar contacts are cleaned, the collar goes on Player B, the pouch is zipped, and Player B gets one test pulse. | Tech |
+| 7 | **Round 2 (1 minute)** | Free play again. Player B wears the collar. | Game master |
+| 8 | Photo review | Each player sees only their own photos from the round they were shocked in, and keeps or deletes them. Kept photos are AirDropped from the team phone. | Photo host |
+
+## Instructions script (read by the game master)
+
+> "You've each got a gun and a vest. It's laser tag: shoot each other as much as you like. Every hit takes a candid photo of you.
+>
+> One vest has a shock collar. When you're hit while wearing it, you get a small shock on your arm. You'll feel a test one first so you know what it's like.
+>
+> Stay inside the tape. Use the boxes to hide behind, but don't touch or move them, and don't touch each other. After a hit, the gun needs a second to reload, so there's no point spamming it.
+>
+> Each round is one minute. Then you swap vests, so you both get a turn with the collar. We clean the collar between rounds.
+>
+> At the end you'll see the photos from your shock round and keep the ones you like. We'll AirDrop them to you.
+>
+> If anything feels wrong, say *stop* and we pause straight away. Who wants the collar first?"
