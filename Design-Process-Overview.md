@@ -166,7 +166,7 @@ E.g. (genuinely candid) photo:
 
 ### 4. The Guns
 
-**Starting point:** Shash's working IR setup (a 38 kHz IR LED and a TSOP-style receiver). I built both guns on top of it and connected each gun to its own camera, so a hit on a vest makes the shooter's camera take a photo.
+**Starting point:** Shash's working IR setup (a 38 kHz IR LED and a TSOP-style receiver). I (Jet) built both guns on top of it and connected each gun to its own camera, so a hit on a vest makes the shooter's camera take a photo.
 
 **Gun hardware**
 - Each gun is a toy gun shell. I took out the AAA batteries and powered the original sound board from the ESP32's 3V3 pin.
@@ -176,7 +176,7 @@ E.g. (genuinely candid) photo:
 - Gun 1 uses an ESP32 dev board. Gun 2 uses a spare ESP32-CAM as a plain ESP32 with the same circuit, and only the pin names change.
 - I soldered to the legs on the underside of the ESP32-CAM's MB base, so the ESP32-CAM itself stays removable. 
 
-**Problem 1: two guns **
+**Problem 1: two guns**
 With two guns, a hit needs to trigger only the shooter's camera.
 - *Fix:* each gun sends 20 pulses at 38 kHz, with a different pulse length: 800 µs for gun 1 and 1600 µs for gun 2. The vest averages the pulse lengths to work out which gun fired, then broadcasts "HIT1" or "HIT2" over ESP-NOW. Each camera only reacts to its own gun's number.
 
