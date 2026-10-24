@@ -24,7 +24,23 @@ Electronically, the major components to design can be categorised into 3 systems
 
 
 ### 2. The Haptic Feedback System
-Still in development and will be part of the next phase of development - but will be deployed such that the player being hit will feel a slight shock.
+
+- **Why:** in the paper prototype, every pair said a hit didn't register in their body and asked for feedback: "a vibration? Lights? Sounds?" We chose a **shock**: the feedback is a visible reaction, and the camera is there to catch it.
+
+- **Initial approach:** a consumer shock collar with a wireless remote. Instead of modifying the collar's electronics, I (Dwij) automated the remote: a **servo** sits against the remote's button and presses it when the vest registers a hit. I first tested the remote by hand to confirm the collar responds reliably, then added the servo.
+
+- **How it works:**
+    - The vest's ESP32 (an ESP32-CAM board, camera unused) reads the IR receiver. A hit counts only if at least 8 of the gun's 20 pulses arrive, which filters out stray IR.
+    - On a hit, the vest broadcasts "HIT1" or "HIT2" over ESP-NOW so the shooter's camera takes a photo. On the vest wearing the collar, it also swings the servo arm from 90° to 60° for 300 ms to click the remote's button, then returns it to rest.
+    - Wiring: servo signal → IO14, servo power → 5V, ground → GND; IR receiver → IO13.
+    - The press angle is tuned so the arm just clicks the button without jamming against it.
+
+- **Limitations discovered:**
+    - Hits can arrive faster than a servo can press a button, so the vest ignores repeat hits within 0.5 s. We turned this into a rule of the game: players are told the gun "reloads" after a hit.
+
+- **Level and placement:** set by our bench test with 11 participants: **level 13**, worn on the **upper arm** (see Bench Tests in the Design Process Overview).
+
+- **Current Implementation:** servo-pressed shock collar on the upper arm at level 13, triggered automatically by a registered hit, with the remote, servo and vest electronics in a zipped waist pouch.
 
 
 ### 3. The photographing system
