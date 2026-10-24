@@ -175,6 +175,8 @@ E.g. (genuinely candid) photo:
 - A laser module stays on as an aiming dot.
 - Gun 1 uses an ESP32 dev board. Gun 2 uses a spare ESP32-CAM as a plain ESP32 with the same circuit, and only the pin names change.
 - I soldered to the legs on the underside of the ESP32-CAM's MB base, so the ESP32-CAM itself stays removable. 
+<img width="300" height="450" alt="WhatsApp Image 2026-10-23 at 10 42 43 PM" src="https://github.com/user-attachments/assets/48e57b1a-80c9-4790-ba64-922e6c95da23" />
+
 
 **Problem 1: two guns**
 With two guns, a hit needs to trigger only the shooter's camera.
@@ -185,6 +187,7 @@ With two guns, a hit needs to trigger only the shooter's camera.
 - Two cameras recording into two buffers means a hit uses the newest frame, so the photo is taken about 0.1 s after the hit instead of about 1 s later.
 - Blur from fast movement: the standard exposure settings do nothing on this chip, so the code writes the chip's own exposure registers to set a faster shutter. 
 - Storage: the SD card has to be FAT32 and 32 GB or smaller. Mine started as exFAT and failed until I reformatted it.
+
 
 **Problem 3: gun 2's flickering IR (power)**
 Gun 2's IR was unreliable and flickered. 
@@ -197,6 +200,9 @@ Gun 2's IR was unreliable and flickered.
 - On the ESP32-CAM, IO12 can't be used for an input that idles high, such as a trigger or receiver. If it's high at power-up, the board won't boot.
 - A soldered joint on gun 1's trigger splice broke. On gun 2 I added hot glue where each wire leaves a joint, and tested after every step.
 - All boards have to run matching code. The old vest code rejects gun 2's longer pulses.
+<img width="300" height="450" alt="shock" src="https://github.com/user-attachments/assets/deaff59e-3d54-4893-bea1-f02fd02fcea5" />
+<img width="300" height="450" alt="speaker" src="https://github.com/user-attachments/assets/b22e2f6e-1f4d-492f-8a3a-0d4a68a991a5" />
+
 
 **Known limitation:** photos record which gun took them, but not which player was hit. The vest would have to add its ID to the message.
 
