@@ -163,3 +163,42 @@ E.g. (genuinely candid) photo:
 
 <img width="300" alt="eg_img" src="https://github.com/user-attachments/assets/05968370-d141-4d0a-8696-e75340273a87" />
 
+
+### 4. The Guns
+
+**Starting point:** Shash's working IR setup (a 38 kHz IR LED and a TSOP-style receiver). I built both guns on top of it and connected each gun to its own camera, so a hit on a vest makes the shooter's camera take a photo.
+
+**Gun hardware**
+- Each gun is a toy gun shell. I took out the AAA batteries and powered the original sound board from the ESP32's 3V3 pin.
+- The trigger switch and the sound board's trigger wire share one ESP32 pin, so pulling the trigger plays the sound and fires the IR with no extra parts.
+- The IR LED is driven through a BC337 transistor (1 kΩ on the base, 33 Ω on the LED) with no lens. This was a big improvement in range.
+- A laser module stays on as an aiming dot.
+- Gun 1 uses an ESP32 dev board. Gun 2 uses a spare ESP32-CAM as a plain ESP32 with the same circuit, and only the pin names change.
+- I soldered to the legs on the underside of the ESP32-CAM's MB base, so the ESP32-CAM itself stays removable. 
+
+**Problem 1: two guns **
+With two guns, a hit needs to trigger only the shooter's camera.
+- *Fix:* each gun sends 20 pulses at 38 kHz, with a different pulse length: 800 µs for gun 1 and 1600 µs for gun 2. The vest averages the pulse lengths to work out which gun fired, then broadcasts "HIT1" or "HIT2" over ESP-NOW. Each camera only reacts to its own gun's number.
+
+**Problem 2: the camera**
+- The earlier JPEG failures came from the camera chip (GC2145), which can't make JPEGs itself. The camera code now captures raw pixels and converts them to JPEG on the board.
+- Two cameras recording into two buffers means a hit uses the newest frame, so the photo is taken about 0.1 s after the hit instead of about 1 s later.
+- Blur from fast movement: the standard exposure settings do nothing on this chip, so the code writes the chip's own exposure registers to set a faster shutter. 
+- Storage: the SD card has to be FAT32 and 32 GB or smaller. Mine started as exFAT and failed until I reformatted it.
+
+**Problem 3: gun 2's flickering IR (power)**
+Gun 2's IR was unreliable and flickered. 
+- *Cause:* the gun board and its camera shared one USB-C triple-split cable. The camera's current spikes sagged the shared line. It was still unreliable on a wall charger.
+- *Fix:* separate power supplies. Each gun uses a power bank with two USB ports, one cable for the gun board and one for the camera, and no wires between the two boards.
+- Small power banks can switch off at low draw and can't drive a split cable. A 66 W bank worked.
+
+**Problem 4: noise and reliability**
+- The sound board glitched the IR receiver when they shared power, which is why the receiver sits on the vest and not on the gun.
+- On the ESP32-CAM, IO12 can't be used for an input that idles high, such as a trigger or receiver. If it's high at power-up, the board won't boot.
+- A soldered joint on gun 1's trigger splice broke. On gun 2 I added hot glue where each wire leaves a joint, and tested after every step.
+- All boards have to run matching code. The old vest code rejects gun 2's longer pulses.
+
+**Known limitation:** photos record which gun took them, but not which player was hit. The vest would have to add its ID to the message.
+
+
+
