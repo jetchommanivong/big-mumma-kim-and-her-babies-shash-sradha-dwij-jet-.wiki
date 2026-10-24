@@ -58,8 +58,9 @@ E.g. (genuinely candid) photo:
 - Gun 1 uses an ESP32 dev board. Gun 2 uses a spare ESP32-CAM as a plain ESP32 with the same circuit, and only the pin names change.
 - I soldered to the legs on the underside of the ESP32-CAM's MB base, so the ESP32-CAM itself stays removable. 
 <img width="300" height="450" alt="WhatsApp Image 2026-10-23 at 10 42 43 PM" src="https://github.com/user-attachments/assets/48e57b1a-80c9-4790-ba64-922e6c95da23" />
-- **Testing:** Tested on breadboard initially to check if the gun triggers the IR transmitter and if it gets received by the receiver
-- **Video:** [Prototype 1](https://drive.google.com/file/d/1PbqFslm_rMGS1VVZ6qgc0A4E58lAEMIm/view?usp=sharing)
+
+**Testing:** Tested on breadboard initially to check if the gun triggers the IR transmitter and if it gets received by the receiver
+**Video:** [Prototype 1](https://drive.google.com/file/d/1PbqFslm_rMGS1VVZ6qgc0A4E58lAEMIm/view?usp=sharing)
 
 **Problem 1: two guns**
 With two guns, a hit needs to trigger only the shooter's camera.
