@@ -203,8 +203,8 @@ When we tested the guns in class, hits were unreliable. The vest often missed sh
 - *Stronger LED drive:* the IR LED was first driven straight from an ESP32 pin, which is only meant to supply a small current (around 20 mA). We moved it to a BC337 transistor with a 1 kΩ resistor on its base, and powered the LED from the 5V pin through a 33 Ω resistor. We tried different resistor values along the way [original value(s) → final 33 Ω]. Calculated, not measured, this lets the LED draw roughly 100 mA while it's on, so the beam is much brighter.
 - *Capacitor:* we added a [value, e.g. 470 µF] capacitor [placement, e.g. across 5V and GND near the LED circuit]. The LED fires in rapid bursts of 38 kHz pulses, so it pulls current in sharp spikes. The capacitor supplies those spikes, so the 5V supply doesn't dip with each pulse and the beam stays strong through the whole burst.
 - *Lens:* I tried a lens on the IR LED to focus the beam. It helped a little, but hits were still unreliable, so the final build has no lens.
-- *Power:* the problem that remained turned out to be gun 2's shared power cable (Problem 4 below), which sagged whenever the camera drew current. Separate power supplies fixed it.
-
+- *Power:* the problem that remained turned out to be gun 2's shared power cable (Problem 5 below), which sagged whenever the camera drew current. Separate power supplies fixed it.
+- **Video:** [Range Test](https://drive.google.com/file/d/1Nn2IsS6o-xIiicT5bHhR60OHUKfY2p4c/view?usp=sharing)
 
 **Problem 5: noise and reliability**
 - The sound board glitched the IR receiver when they shared power, which is why the receiver sits on the vest and not on the gun.
