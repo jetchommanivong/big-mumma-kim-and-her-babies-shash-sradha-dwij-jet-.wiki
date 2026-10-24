@@ -67,7 +67,7 @@ Eating/chewing, mid-word, and "confused/disgusted" candid expressions came up re
 
 ---
 
-## User Testing
+## Paper Prototype - User Testing
 <img width="439" height="564" alt="Screenshot 2026-09-22 at 11 40 01 am" src="https://github.com/user-attachments/assets/64eb45d4-cb71-4dc6-97f8-a83ab7e2d156" />
 <img width="392" height="358" alt="Screenshot 2026-09-22 at 11 40 15 am" src="https://github.com/user-attachments/assets/1e8a7a59-bd4e-40fe-9be6-93eb27aa6541" />
 <img width="326" height="607" alt="Screenshot 2026-09-22 at 11 40 30 am" src="https://github.com/user-attachments/assets/3e5cb9b9-e421-461f-a923-7ae1c6d14475" />
