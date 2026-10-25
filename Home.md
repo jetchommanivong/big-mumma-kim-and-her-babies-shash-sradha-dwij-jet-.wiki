@@ -13,7 +13,7 @@ A two-player laser tag game where every hit takes a candid photo. Start with the
 ## Contents
 
 1. [Design Process Overview](https://github.com/jetchommanivong/big-mumma-kim-and-her-babies-shash-sradha-dwij-jet-/wiki/1.-Design-Process-Overview): promotional material, posters, summary, process, who did what
-2. [User Research](https://github.com/jetchommanivong/big-mumma-kim-and-her-babies-shash-sradha-dwij-jet-/wiki/2.-User-Research): interviews, secondary research, idea validation, paper prototype, bench tests and final playtest
+2. [User Research and Testing](https://github.com/jetchommanivong/big-mumma-kim-and-her-babies-shash-sradha-dwij-jet-/wiki/2.-User-Research): interviews, secondary research, idea validation, paper prototype, bench tests and final playtest
 3. [The Build](https://github.com/jetchommanivong/big-mumma-kim-and-her-babies-shash-sradha-dwij-jet-/wiki/3.-The-Build): hit detection, haptic feedback, cameras, guns and vests
 4. [Prototype Deployment & Gameplay](https://github.com/jetchommanivong/big-mumma-kim-and-her-babies-shash-sradha-dwij-jet-/wiki/4.-Prototype-Deployment-&-Gameplay): setup, deployment instructions, rules and the game master script
 5. [Ethical Considerations](https://github.com/jetchommanivong/big-mumma-kim-and-her-babies-shash-sradha-dwij-jet-/wiki/5.-Ethical-Considerations): risks, responsibilities and safeguards
