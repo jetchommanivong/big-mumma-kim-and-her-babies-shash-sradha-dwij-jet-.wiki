@@ -333,10 +333,6 @@ _Decisions_
 - **Onboarding:** play Kim's promo video, then read the rules as bullet points.
 - **Action:** Tuesday Kim and Dwij Pitch. Thursday Sradha and Shash pitch.
 
-**Tue 20 Oct: Exhibition session 1 (Advanced Engineering)**
-
-- First exhibition session.
-- Promo video: https://youtu.be/YRz7WMZ7uqo
 
 **Wed 21 Oct: Plan for session 2 (in chat)**
 
