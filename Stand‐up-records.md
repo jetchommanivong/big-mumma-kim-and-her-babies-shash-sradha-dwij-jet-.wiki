@@ -215,8 +215,6 @@ _Decisions / actions for next week_
 - Sradha shared the **storyboard**. Dwij shared **Research Findings**.
 ## Week 9 · 21–27 Sep
 
-> The formative **Week 9 in-class stand-up** happened this week (per the course outline). Our notes from it weren't posted in the chat; add them here.
-
 **Mon 21 Sep (in chat)**
 
 - Jet found the **GitHub Wiki** tab.
